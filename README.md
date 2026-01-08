@@ -6,6 +6,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Keenegan-181717?style=flat&logo=github)](https://github.com/Keenegan)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/albin-g-36412799/)
 
+**🇬🇧 [English version](README_EN.md)**
+
 ---
 
 ## 👨‍💻 À propos
