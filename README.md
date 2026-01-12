@@ -85,11 +85,11 @@ Contribution majeure au développement et à l'optimisation de services backend 
 
 **🚀 Réalisations clés :**
 - **Migration technologique majeure :** Pilotage de la refonte complète d'API legacy PHP vers **Rust** et **Go**, améliorant significativement la performance, la scalabilité et la maintenabilité des services critiques
-- **Architecture Data Mesh :** Conception et implémentation from scratch d'une pipeline de données AWS (Kinesis, Lambda, DynamoDB) reliant services backend et plateforme analytics, permettant un traitement temps réel des événements
+- **Architecture Data Mesh :** Contribution à la mise en place d'une architecture Data Mesh à l'échelle de Bedrock, rendant les équipes backend responsables des données analytiques qu'elles génèrent. POCs, intégration backend et contributions au module Terraform automatisant la création de pipelines CDC (DynamoDB Streams → Kinesis → Firehose → S3 Parquet) avec catalogue Glue pour les data analysts
 - **Développement orienté fiabilité :** Design et développement de nouvelles API REST/GraphQL résilientes pour supporter les pics de charge réguliers (matchs sportifs, lancements de contenus) et l'évolution continue des besoins produit
 - **Excellence opérationnelle :** Mise en place de tests automatisés (unitaires, intégration), revues de code systématiques, monitoring proactif avec NewRelic (dashboards, alertes personnalisées)
 
-**Technologies :** Rust · Go · PHP · AWS (DynamoDB, Kinesis, S3, Lambda) · Terraform · Microservices · GraphQL
+**Technologies :** Rust · Go · PHP · AWS (DynamoDB, Kinesis, S3, Lambda, ...) · Terraform · Microservices · GraphQL
 
 ---
 

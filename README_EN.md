@@ -85,11 +85,11 @@ Major contribution to the development and optimization of **high-traffic** backe
 
 **🚀 Key achievements:**
 - **Major technology migration:** Led complete refactoring of legacy PHP APIs to **Rust** and **Go**, significantly improving performance, scalability, and maintainability of critical services
-- **Data Mesh architecture:** Design and from-scratch implementation of an AWS data pipeline (Kinesis, Lambda, DynamoDB) connecting backend services and analytics platform, enabling real-time event processing
+- **Data Mesh architecture:** Contribution to the implementation of a company-wide Data Mesh architecture, empowering backend teams to own their anlytic data. POCs, backend integration, and contributions to the Terraform module automating CDC pipeline creation (DynamoDB Streams → Kinesis → Firehose → S3 Parquet) with Glue catalog for data analysts
 - **Reliability-driven development:** Design and development of new resilient REST/GraphQL APIs to support regular traffic spikes (sports matches, content launches) and continuous product needs evolution
 - **Operational excellence:** Implementation of automated tests (unit, integration), systematic code reviews, proactive monitoring with NewRelic (custom dashboards and alerts)
 
-**Technologies:** Rust · Go · PHP · AWS (DynamoDB, Kinesis, S3, Lambda) · Terraform · Microservices · GraphQL
+**Technologies:** Rust · Go · PHP · AWS (DynamoDB, Kinesis, S3, Lambda, ...) · Terraform · Microservices · GraphQL
 
 ---
 
