@@ -189,7 +189,8 @@ Active contributions to the [Drupal (PHP)](https://www.drupal.org/u/keenegan) ec
 
 ## 🎓 Education
 
-**Golang Backend Developer** (CPF Training)
+**Golang Backend Developer**
+Global Digital University (Formation CPF)
 📅 2026
 
 **Bachelor's Degree in Computer Systems and Software**
