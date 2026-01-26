@@ -189,7 +189,8 @@ Contributions actives à l'écosystème [Drupal (PHP)](https://www.drupal.org/u/
 
 ## 🎓 Formation
 
-**Développeur Backend Golang** (Formation CPF)
+**Développeur Backend Golang**
+Global Digital University (Formation CPF)
 📅 2026
 
 **Licence Professionnelle Systèmes Informatiques et Logiciels**
